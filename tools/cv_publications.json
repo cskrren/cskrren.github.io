@@ -1,0 +1,406 @@
+[
+  {
+    "title": "StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos",
+    "authors": "Kerui Ren , Linning Xu, Tenghui Wang, Weipeng Zhong, Kaiwen Song, Mulin Yu, Tao Lu, Bo Dai",
+    "venue": "arXiv 2026",
+    "url": "https://arxiv.org/abs/2611.36203",
+    "links": [
+      [
+        "Project",
+        "https://stereohand.github.io/"
+      ],
+      [
+        "Code",
+        "https://github.com/stereohand/StereoHand"
+      ],
+      [
+        "Paper",
+        "https://arxiv.org/pdf/2611.36203"
+      ]
+    ]
+  },
+  {
+    "title": "Dexify: Dexterous Hand–Object Retargeting Made Easy with a Differentiable World Model",
+    "authors": "Tenghui Wang, Kaiwen Song, Kerui Ren , Xijie Yang, Xinzhe Wang, Xingyu Miao, Yuanbo Xiangli, Tao Lu, Mulin Yu, Feng Gao",
+    "venue": "arXiv 2026",
+    "url": "https://arxiv.org/abs/2611.41056",
+    "links": [
+      [
+        "Project",
+        "https://sanbens.github.io/dexify/"
+      ],
+      [
+        "Code",
+        "https://github.com/sanbens/dexify"
+      ],
+      [
+        "Paper",
+        "https://arxiv.org/pdf/2611.41056"
+      ]
+    ]
+  },
+  {
+    "title": "ViDiHand2: Unifying Video Diffusion Priors and Hand Geometry for 3D Hand Motion Reconstruction in the Wild",
+    "authors": "Yuxi Wang, Yufei Liu, Chengkai Jin, Qingyue Chen, Wenqi Ouyang, Tianyi Wei, Kerui Ren , Siyuan Huang, Zhiqi Shen, Hongsheng Li, Xingang Pan",
+    "venue": "arXiv 2026",
+    "url": "https://arxiv.org/abs/2611.30597v2",
+    "links": [
+      [
+        "Project",
+        "https://vidihand2.github.io/"
+      ],
+      [
+        "Code",
+        "https://github.com/NTUYWANG103/ViDiHand"
+      ],
+      [
+        "Paper",
+        "https://arxiv.org/pdf/2611.30597v2"
+      ]
+    ]
+  },
+  {
+    "title": "Real2Gym: Building Gyms from Videos, Bringing Skills to Robots",
+    "authors": "Kerui Ren* , Yingxiang Xu*, Kaiwen Song, Lingning Xu, Mu Huang, Bo Dai, Mulin Yu†, Tao Lu†",
+    "venue": "arxiv 2026",
+    "url": "https://arxiv.org/abs/2609.37089",
+    "links": [
+      [
+        "Project",
+        "https://real2gym.github.io/"
+      ],
+      [
+        "Real2Sim Code",
+        "https://github.com/real2gym/Real2Gym"
+      ],
+      [
+        "Agent Code",
+        "https://github.com/real2gym/R2G_Agent"
+      ],
+      [
+        "Paper",
+        "https://arxiv.org/pdf/2609.37089"
+      ]
+    ]
+  },
+  {
+    "title": "InfiniHand: Streaming World-Space Hand Motion Estimation from Egocentric Video",
+    "authors": "Kerui Ren , Kaiwen Song, Weiguang Zhao, Yuxi Wang, Yufei Liu, Bo Dai, Haoyu Guo, Chunhua Shen, Mulin Yu†, Tao Lu†, Junting Dong",
+    "venue": "arxiv 2026",
+    "url": "https://arxiv.org/abs/2609.35743",
+    "links": [
+      [
+        "Project",
+        "https://infinihand.github.io/"
+      ],
+      [
+        "Code",
+        "https://github.com/infinihand/InfiniHand"
+      ],
+      [
+        "Paper",
+        "https://arxiv.org/pdf/2609.35743"
+      ]
+    ]
+  },
+  {
+    "title": "InternW0-Δ: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data",
+    "authors": "Physical Intelligence Team",
+    "venue": "technical report",
+    "url": "https://arxiv.org/abs/2609.31394",
+    "links": [
+      [
+        "Project",
+        "https://internrobotics.github.io/InternW0-Delta/"
+      ],
+      [
+        "Code",
+        "https://github.com/InternRobotics/InternW0-Delta"
+      ],
+      [
+        "Paper",
+        "https://arxiv.org/pdf/2609.31394"
+      ]
+    ]
+  },
+  {
+    "title": "GeoVerse: World-Consistent Novel View Synthesis in Geometric Latent Space",
+    "authors": "Kerui Ren , Tao Lu, Linning Xu, Changjian Jiang, Mu Huang, Chunhua Shen, Mulin Yu†, Bo Dai†",
+    "venue": "arxiv 2026",
+    "url": "https://arxiv.org/abs/2609.35734",
+    "links": [
+      [
+        "Project",
+        "https://geoverse-nvs.github.io/"
+      ],
+      [
+        "Code",
+        "https://github.com/geoverse-nvs/GeoVerse"
+      ],
+      [
+        "Paper",
+        "https://arxiv.org/pdf/2609.35734"
+      ]
+    ]
+  },
+  {
+    "title": "MIRAGE: Metric Inference and Reliability-Aware Gaussian Estimation from Feed-Forward Vision",
+    "authors": "Xinzhe Wang, Changjian Jiang, Kaiwen Song, Xudong Li, Kerui Ren , Ran Yi, Lizhuang Ma, Chunhua Shen, Linning Xu, Tao Lu, Mulin Yu†",
+    "venue": "arxiv 2026",
+    "url": "https://arxiv.org/abs/2610.12568",
+    "links": [
+      [
+        "Project",
+        "https://hiroxzwang.github.io/publications/mirage/"
+      ],
+      [
+        "Paper",
+        "https://arxiv.org/pdf/2610.12568"
+      ]
+    ]
+  },
+  {
+    "title": "AquaFlow: A Monocular Gaussian Splatting SLAM for Underwater Streaming Reconstruction",
+    "authors": "Yingxiang Xu*, Kerui Ren* , Wenqi Guo, Changjian Jiang, Tao Lu, Linning Xu, Mulin Yu†",
+    "venue": "arxiv 2026",
+    "url": "https://arxiv.org/abs/2608.22906",
+    "links": [
+      [
+        "Paper",
+        "https://arxiv.org/pdf/2608.22906"
+      ]
+    ]
+  },
+  {
+    "title": "M³: Dense Matching Meets Multi-View Foundation Models for Monocular Gaussian Splatting SLAM",
+    "authors": "Kerui Ren , Guanghao Li, Changjian Jiang, Yingxiang Xu, Tao Lu, Linning Xu, Junting Dong, Jiangmiao Pang, Mulin Yu†, Bo Dai†",
+    "venue": "SIGGRAPH Asia 2026",
+    "url": "https://arxiv.org/abs/2603.16844",
+    "links": [
+      [
+        "Project",
+        "https://city-super.github.io/M3/"
+      ],
+      [
+        "Code",
+        "https://github.com/InternRobotics/M3"
+      ],
+      [
+        "Paper",
+        "https://arxiv.org/pdf/2603.16844"
+      ]
+    ]
+  },
+  {
+    "title": "SoMA: A Real-to-Sim Neural Simulator for Robotic Soft-body Manipulation",
+    "authors": "Mu Huang, Hui Wang, Kerui Ren , Linning Xu, Yunsong Zhou, Mulin Yu, Bo Dai, Jiangmiao Pang",
+    "venue": "ICML 2026",
+    "url": "https://arxiv.org/abs/2602.02402",
+    "links": [
+      [
+        "Project",
+        "https://city-super.github.io/SoMA/"
+      ],
+      [
+        "Code",
+        "https://github.com/Wrioste/SoMA"
+      ],
+      [
+        "Paper",
+        "https://arxiv.org/pdf/2602.02402"
+      ]
+    ]
+  },
+  {
+    "title": "EAG-PT: Emission-Aware Gaussians and Path Tracing for Indoor Scene Reconstruction and Editing",
+    "authors": "Xijie Yang, Mulin Yu, Changjian Jiang, Kerui Ren , Tao Lu, Jiangmiao Pang, Dahua Lin, Bo Dai, Linning Xu",
+    "venue": "SIGGRAPH 2026",
+    "url": "https://arxiv.org/abs/2601.23065",
+    "links": [
+      [
+        "Paper",
+        "https://arxiv.org/pdf/2601.23065"
+      ]
+    ]
+  },
+  {
+    "title": "PLANING: A Loosely Coupled Triangle-Gaussian Framework for Streaming 3D Reconstruction",
+    "authors": "Changjian Jiang*, Kerui Ren* , Xudong Li, Kaiwen Song, Guanghao Li, Linning Xu, Tao Lu, Junting Dong, Yu Zhang†, Bo Dai, Mulin Yu†",
+    "venue": "NeurIPS 2026",
+    "url": "https://arxiv.org/abs/2601.22046",
+    "links": [
+      [
+        "Project",
+        "https://city-super.github.io/PLANING/"
+      ],
+      [
+        "Code",
+        "https://github.com/InternRobotics/PLANING"
+      ],
+      [
+        "Paper",
+        "https://arxiv.org/pdf/2601.22046"
+      ]
+    ]
+  },
+  {
+    "title": "ARTDECO: Towards Efficient and High-Fidelity On-the-Fly 3D Reconstruction with Structured Scene Representation",
+    "authors": "Guanghao Li*, Kerui Ren* , Linning Xu, Zhewen Zheng, Changjian Jiang, Xin Gao, Bo Dai, Jian Pu†, Mulin Yu†, Jiangmiao Pang",
+    "venue": "ICLR 2026",
+    "url": "https://arxiv.org/abs/2510.08551",
+    "links": [
+      [
+        "Project",
+        "https://city-super.github.io/artdeco/"
+      ],
+      [
+        "Code",
+        "https://github.com/InternRobotics/ARTDECO"
+      ],
+      [
+        "Paper",
+        "https://arxiv.org/pdf/2510.08551"
+      ]
+    ]
+  },
+  {
+    "title": "AnySplat: Feed-forward 3D Gaussian Splatting from Unconstrained Views",
+    "authors": "Lihan Jiang*, Yucheng Mao*, Linning Xu, Tao Lu, Kerui Ren , Yichen Jin, Xudong Xu, Mulin Yu, Jiangmiao Pang, Feng Zhao†, Dahua Lin, Bo Dai†",
+    "venue": "SIGGRAPH Asia 2025 (ACM TOG)",
+    "url": "https://arxiv.org/abs/2505.23716",
+    "links": [
+      [
+        "Project",
+        "https://city-super.github.io/anysplat/"
+      ],
+      [
+        "Code",
+        "https://github.com/OpenRobotLab/AnySplat"
+      ],
+      [
+        "Paper",
+        "https://arxiv.org/pdf/2505.23716"
+      ]
+    ]
+  },
+  {
+    "title": "MV-CoLight: Efficient Object Compositing with Consistent Lighting and Shadow Generation",
+    "authors": "Kerui Ren , Jiayang Bai, Linning Xu, Lihan Jiang, Jiangmiao Pang, Mulin Yu†, Bo Dai†",
+    "venue": "NeurIPS 2025",
+    "url": "https://arxiv.org/abs/2505.21483",
+    "links": [
+      [
+        "Project",
+        "https://city-super.github.io/mvcolight/"
+      ],
+      [
+        "Paper",
+        "https://arxiv.org/pdf/2505.21483"
+      ]
+    ]
+  },
+  {
+    "title": "HaloGS: Loose Coupling of Compact Geometry and Gaussian Splats for 3D Scenes",
+    "authors": "Changjian Jiang*, Kerui Ren* , Linning Xu, Jiong Chen, Jiangmiao Pang, Yu Zhang, Bo Dai, Mulin Yu†",
+    "venue": "ISPRS 2026",
+    "url": "https://arxiv.org/abs/2505.20267",
+    "links": [
+      [
+        "Project",
+        "https://city-super.github.io/halogs/"
+      ],
+      [
+        "Paper",
+        "https://arxiv.org/pdf/2505.20267"
+      ]
+    ]
+  },
+  {
+    "title": "Novel Demonstration Generation with Gaussian Splatting Enables Robust One-Shot Manipulation",
+    "authors": "Sizhe Yang , Wenye Yu , Jia Zeng, Jun Lv, Kerui Ren , Cewu Lu, Dahua Lin, Jiangmiao Pang†",
+    "venue": "RSS 2025",
+    "url": "https://www.roboticsproceedings.org/rss21/p146.pdf",
+    "links": [
+      [
+        "Project",
+        "https://yangsizhe.github.io/robosplat/"
+      ],
+      [
+        "Code",
+        "https://github.com/OpenRobotLab/RoboSplat"
+      ],
+      [
+        "Paper",
+        "https://www.roboticsproceedings.org/rss21/p146.pdf"
+      ]
+    ]
+  },
+  {
+    "title": "Horizon-GS: Unified 3D Gaussian Splatting for Large-Scale Aerial-to-Ground Scenes",
+    "authors": "Lihan Jiang*, Kerui Ren* , Mulin Yu, Linning Xu, Junting Dong, Tao Lu, Feng Zhao, Dahua Lin, Bo Dai†",
+    "venue": "CVPR 2025",
+    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Jiang_Horizon-GS_Unified_3D_Gaussian_Splatting_for_Large-Scale_Aerial-to-Ground_Scenes_CVPR_2025_paper.html",
+    "links": [
+      [
+        "Project",
+        "https://city-super.github.io/horizon-gs/"
+      ],
+      [
+        "Code",
+        "https://github.com/OpenRobotLab/HorizonGS"
+      ],
+      [
+        "Paper",
+        "https://openaccess.thecvf.com/content/CVPR2025/papers/Jiang_Horizon-GS_Unified_3D_Gaussian_Splatting_for_Large-Scale_Aerial-to-Ground_Scenes_CVPR_2025_paper.pdf"
+      ]
+    ]
+  },
+  {
+    "title": "Bootstrap-GS: Self-Supervised Augmentation for High-Fidelity Gaussian Splatting",
+    "authors": "Yifei Gao*, Kerui Ren* , Jie Ou, Lei Wang, Jiaji Wu, Jun Cheng",
+    "venue": "arxiv 2025",
+    "url": "https://arxiv.org/abs/2404.18669",
+    "links": [
+      [
+        "Code",
+        "https://github.com/yileijin/Bootstrap-GS"
+      ],
+      [
+        "Paper",
+        "https://arxiv.org/pdf/2404.18669"
+      ]
+    ]
+  },
+  {
+    "title": "Octree-GS: Towards Consistent Real-time Rendering with LOD-Structured 3D Gaussians",
+    "authors": "Kerui Ren* , Lihan Jiang*, Tao Lu, Mulin Yu, Linning Xu, Zhangkai Ni, Bo Dai†",
+    "venue": "TPAMI 2025",
+    "url": "https://ieeexplore.ieee.org/document/10993308",
+    "links": [
+      [
+        "Project",
+        "https://city-super.github.io/octree-gs/"
+      ],
+      [
+        "Code",
+        "https://github.com/city-super/Octree-GS"
+      ],
+      [
+        "Paper",
+        "https://arxiv.org/pdf/2403.17898"
+      ]
+    ]
+  },
+  {
+    "title": "Semantic Masking with Curriculum Learning for Robust HDR Image Reconstruction",
+    "authors": "Zhangkai Ni, Yang Zhang, Kerui Ren , Wenhan Yang†, Hanli Wang†, Sam Kwong",
+    "venue": "IJCV 2025",
+    "url": "https://link.springer.com/article/10.1007/s11263-025-02504-5?utm_source=rct_congratemailt",
+    "links": [
+      [
+        "Code",
+        "https://github.com/eezkni/SMHDR"
+      ]
+    ]
+  }
+]
