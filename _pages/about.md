@@ -40,7 +40,7 @@ My research interests lie in embodied AI and agentic real2sim. I have published 
 
 (†: corresponding author; * :equal contribution)
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/StereoHand.png' alt="StereoHand method overview" loading="lazy" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/StereoHand-teaser.webp' alt="StereoHand teaser" loading="lazy" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos](https://arxiv.org/abs/2611.36203)
@@ -52,7 +52,7 @@ My research interests lie in embodied AI and agentic real2sim. I have published 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/Dexify.png' alt="Dexify method overview" loading="lazy" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/Dexify-teaser.png' alt="Dexify teaser" loading="lazy" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Dexify: Dexterous Hand–Object Retargeting Made Easy with a Differentiable World Model](https://arxiv.org/abs/2611.41056)
@@ -64,7 +64,7 @@ Tenghui Wang, Kaiwen Song, **Kerui Ren**, Xijie Yang, Xinzhe Wang, Xingyu Miao, 
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/ViDiHand2.png' alt="ViDiHand2 method overview" loading="lazy" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/ViDiHand2-teaser.png' alt="ViDiHand2 teaser" loading="lazy" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [ViDiHand2: Unifying Video Diffusion Priors and Hand Geometry for 3D Hand Motion Reconstruction in the Wild](https://arxiv.org/abs/2611.30597v2)
