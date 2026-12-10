@@ -40,6 +40,18 @@ My research interests lie in embodied AI and agentic real2sim. I have published 
 
 (†: corresponding author; * :equal contribution)
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/LendMeYourHands-teaser.webp' alt="Lend Me Your Hands project teaser" loading="lazy" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models](https://arxiv.org/abs/2612.15069v1)
+
+Kaiwen Song, Tenghui Wang, **Kerui Ren**, Yuping He, Jinkai Cui, Haoyu Guo, Chunhua Shen, Tao Lu, Junting Dong†, Mulin Yu†, Juyong Zhang†
+
+<a class="paper-button" href="https://kevin2000a.github.io/lend_me_your_hands/">Project</a> <a class="paper-button" href="https://github.com/kevin2000A/LendMeYourHands">Code</a> <a class="paper-button" href="https://arxiv.org/pdf/2612.15069v1">Paper</a>
+- We study how to pretrain world action models on egocentric human video. With 17.5k hours of egocentric data and no robot data during pretraining, the resulting recipe achieves about 90% of the improvement provided by robot pretraining under a matched training-sample budget.
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/StereoHand-teaser.webp' alt="StereoHand teaser" loading="lazy" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
