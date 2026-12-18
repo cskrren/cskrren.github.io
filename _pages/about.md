@@ -40,6 +40,18 @@ My research interests lie in embodied AI and agentic real2sim. I have published 
 
 (†: corresponding author; * :equal contribution)
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/ARISE.png' alt="ARISE action rehearsal and skill tree overview" loading="lazy" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree](https://arxiv.org/abs/2612.24235)
+
+Mu Huang, Yubin Hu†, Liangjun Xing, **Kerui Ren**, Tao Lu, Bo Dai†, Yinghao Xu
+
+<a class="paper-button" href="https://arxiv.org/pdf/2612.24235">Paper</a>
+- ARISE uses a vision-language model to check and revise robot trajectories before execution. It learns from past failures to refine a skill tree that robots can reuse across tasks.
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/LendMeYourHands-teaser.webp' alt="Lend Me Your Hands project teaser" loading="lazy" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
