@@ -47,7 +47,7 @@ My research interests lie in embodied AI and agentic real2sim. I have published 
 
 Mu Huang, Yubin Hu†, Liangjun Xing, **Kerui Ren**, Tao Lu, Bo Dai†, Yinghao Xu
 
-<a class="paper-button" href="https://arxiv.org/pdf/2612.24235">Paper</a>
+<a class="paper-button" href="https://robbyant-research.github.io/ARISE/">Project</a> <a class="paper-button" href="https://github.com/Wrioste/ARISE">Code</a> <a class="paper-button" href="https://arxiv.org/pdf/2612.24235">Paper</a>
 - ARISE uses a vision-language model to check and revise robot trajectories before execution. It learns from past failures to refine a skill tree that robots can reuse across tasks.
 </div>
 </div>
